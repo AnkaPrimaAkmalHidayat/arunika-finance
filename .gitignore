@@ -1,0 +1,40 @@
+# Local financial records and backups
+ArunikaData/
+instance/
+data/
+backups/
+uploads/
+*.db
+*.db-*
+*.sqlite*
+*.bak
+*.sql
+*.zip
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.log
+*.pkl
+*.joblib
+
+# Secrets and local settings
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+credentials*.json
+secrets*.json
+
+# Local Python and editor files
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
