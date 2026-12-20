@@ -1,0 +1,37 @@
+.risk-hint{display:flex;align-items:center;gap:12px;background:#eeedff;border:1px solid #e1defc;color:#554895;border-radius:12px;padding:14px 18px;margin-bottom:18px;font-size:13px;line-height:1.55}
+.risk-hint.lab{background:#fff6e6;border-color:#fae8c7;color:#966728}
+.risk-hint .link{margin-left:auto}
+.risknav{margin:0 0 18px;border-bottom:1px solid var(--line);gap:0}
+.risknav .tabs{margin:0;gap:15px}
+.risknav .btn{padding:0 5px;height:43px;border-radius:0;border:0;border-bottom:3px solid transparent;box-shadow:none;color:var(--gray);background:none}
+.risknav .btn.active{color:var(--purple);border-color:var(--purple)}
+.risk .moneyCard{padding:18px 18px 17px}
+.moneyCard>.flex{font-size:13px;color:#555870;font-weight:530}
+.moneyCard strong{font-size:clamp(18px,1.55vw,29px);letter-spacing:-.7px;line-height:1.4;display:block;margin:10px 0 4px;overflow-wrap:anywhere}
+.riskgrid{grid-template-columns:minmax(0,1.7fr) minmax(320px,1fr)}
+.risk .square{width:32px;height:32px}
+.risk .pill{display:inline-block;margin-top:4px;padding:3px 9px}
+.risk .row .end .pill{display:block;margin-left:auto}
+.risk .row>.grow{min-width:95px}
+.risknav .tabs{max-width:100%;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:thin}
+.risk .row .end b{display:block}
+.risk .ellipsis{overflow-wrap:anywhere}
+.risk .riskgrid .row{padding:12px 18px}
+.risk .pad{font-size:13px;color:#52596f;line-height:1.6}
+.risk .pad b{color:var(--ink)}
+.risk .pad .sub{font-size:12px}
+.rlegend{gap:20px;font-size:12px}
+.rlegend .dot{margin-right:4px}
+.risk .segments{display:flex;background:#f3f4fa;border-radius:9px;gap:1px;padding:3px}
+.risk .segments .btn{height:26px;font-size:11.5px;background:transparent;border:0;box-shadow:none;border-radius:7px;color:var(--gray)}
+.risk .segments .btn.active{background:white;color:var(--purple);box-shadow:0 1px 3px #25254314}
+#riskPlot{margin:7px 0 0;min-width:0}
+#riskDay{background:#f7f7fc;border-radius:9px;padding:9px 12px}
+#riskFilter{width:min(255px,100%)}
+.risk-alert{display:flex;gap:10px;align-items:start;padding:14px 15px;border-radius:12px;background:#faf9fe;margin-bottom:8px}
+.risk-alert .i{color:#e8913c}
+.risk .pad .actions{margin:0}
+.risk .pad form{line-height:1.2}
+@media(max-width:1180px){.risk .moneyCard{padding:14px 12px}.moneyCard>.flex{font-size:12px;gap:6px}.risk .pad{padding:0 14px 16px}.risknav .sub{display:none}}
+@media(max-width:930px){.riskgrid{grid-template-columns:1fr}.risk-hint{flex-wrap:wrap;gap:6px}.risknav .tabs{gap:7px;overflow:auto;flex-wrap:nowrap;max-width:100%}.risknav .btn{font-size:12px}.risk .cards{grid-template-columns:repeat(2,minmax(0,1fr))}.risk .segments .btn{padding:0 8px}.risk-hint .link{margin-left:0}}
+@media(max-width:550px){.risk .moneyCard{padding:12px 9px}.risk .moneyCard strong{font-size:clamp(14px,4.1vw,18px)}.moneyCard>.flex{font-size:11px}.moneyCard small{font-size:11px}.risk .square{width:23px;height:23px;border-radius:6px}.risk .square .i{width:14px!important;height:14px!important}.riskgrid .boxhead{gap:6px}.riskgrid .boxhead h2{font-size:14px}.risk .segments .btn{padding:0 6px}.risk .pad .rlegend{gap:10px;font-size:11px}.risk .row{font-size:12px}.risk .link{font-size:12px}}
