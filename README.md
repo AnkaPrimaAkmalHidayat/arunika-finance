@@ -2,6 +2,10 @@
 
 Aplikasi lokal untuk simulasi kas, persediaan, utang, piutang, jurnal dan analisis risiko pembayaran. Arunika menggunakan Python, Flask, SQLite dan scikit-learn.
 
+> **Sedang diperbaiki**
+>
+> Saya sedang merapikan repositori ini dan memperbarui dokumentasinya. Beberapa bagian aplikasi masih saya tinjau, jadi fitur dan petunjuk penggunaan dapat berubah.
+
 ## Menjalankan di Windows
 
 Gunakan Python 3.11 atau lebih baru. Buka terminal di folder yang memuat `app.py` dan jalankan perintah berikut.
